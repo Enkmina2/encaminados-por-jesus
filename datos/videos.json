@@ -2,6 +2,13 @@
  "canal": "UCba5HqD3ftT7QIRCyMqfXyA",
  "videos": [
   {
+   "id": "JGYFVb6ljXc",
+   "titulo": "Película cristiana: el chico sin Código que nadie miraba | La Profecía, cap. 1",
+   "fecha": "2026-11-28",
+   "corto": true,
+   "enlace": "https://www.youtube.com/shorts/JGYFVb6ljXc"
+  },
+  {
    "id": "0SuyjW60Fx8",
    "titulo": "Película cristiana: «Nadie es desecho», el final de La Profecía | La Profecía, cap. 8",
    "fecha": "2026-11-28",
@@ -35,13 +42,6 @@
    "fecha": "2026-11-26",
    "corto": true,
    "enlace": "https://www.youtube.com/shorts/wzK-EM8pKzU"
-  },
-  {
-   "id": "ZEu8uIVqr-g",
-   "titulo": "Autoestima: Dios no hace nada roto | Historia cristiana",
-   "fecha": "2026-11-25",
-   "corto": true,
-   "enlace": "https://www.youtube.com/shorts/ZEu8uIVqr-g"
   }
  ]
 }
