@@ -2,6 +2,20 @@
  "canal": "UCba5HqD3ftT7QIRCyMqfXyA",
  "videos": [
   {
+   "id": "6BiBbScvjss",
+   "titulo": "La Profecía | Tráiler oficial | Novela cristiana juvenil distópica (Sin Código, libro 1)",
+   "fecha": "2026-11-29",
+   "corto": false,
+   "enlace": "https://www.youtube.com/watch?v=6BiBbScvjss"
+  },
+  {
+   "id": "HC_I3MX064w",
+   "titulo": "Película cristiana: la letra de mi madre en la profecía | La Profecía, cap. 2",
+   "fecha": "2026-11-29",
+   "corto": true,
+   "enlace": "https://www.youtube.com/shorts/HC_I3MX064w"
+  },
+  {
    "id": "JGYFVb6ljXc",
    "titulo": "Película cristiana: el chico sin Código que nadie miraba | La Profecía, cap. 1",
    "fecha": "2026-11-28",
@@ -28,20 +42,6 @@
    "fecha": "2026-11-27",
    "corto": true,
    "enlace": "https://www.youtube.com/shorts/89r3yahtMFE"
-  },
-  {
-   "id": "Gw6M61xPvqw",
-   "titulo": "Película cristiana: Jonás maldijo a Dios y Él no lo soltó | La Profecía, cap. 5",
-   "fecha": "2026-11-26",
-   "corto": true,
-   "enlace": "https://www.youtube.com/shorts/Gw6M61xPvqw"
-  },
-  {
-   "id": "wzK-EM8pKzU",
-   "titulo": "Película cristiana: la Torre Iris y el mensaje al revés | La Profecía, cap. 4",
-   "fecha": "2026-11-26",
-   "corto": true,
-   "enlace": "https://www.youtube.com/shorts/wzK-EM8pKzU"
   }
  ]
 }
