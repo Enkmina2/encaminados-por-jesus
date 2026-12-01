@@ -2,6 +2,13 @@
  "canal": "UCba5HqD3ftT7QIRCyMqfXyA",
  "videos": [
   {
+   "id": "-OezTw0l8JE",
+   "titulo": "Tartamudez: debía leer ante todo el colegio… y nadie lo olvidó | Historia cristiana",
+   "fecha": "2026-12-01",
+   "corto": true,
+   "enlace": "https://www.youtube.com/shorts/-OezTw0l8JE"
+  },
+  {
    "id": "PxBA0txVH44",
    "titulo": "No te rindas: iba a abandonar la maratón y un anciano le dijo esto | Historia cristiana",
    "fecha": "2026-11-30",
@@ -35,13 +42,6 @@
    "fecha": "2026-11-29",
    "corto": false,
    "enlace": "https://www.youtube.com/watch?v=6BiBbScvjss"
-  },
-  {
-   "id": "HC_I3MX064w",
-   "titulo": "Película cristiana: la letra de mi madre en la profecía | La Profecía, cap. 2",
-   "fecha": "2026-11-29",
-   "corto": true,
-   "enlace": "https://www.youtube.com/shorts/HC_I3MX064w"
   }
  ]
 }
