@@ -2,6 +2,20 @@
  "canal": "UCba5HqD3ftT7QIRCyMqfXyA",
  "videos": [
   {
+   "id": "gAYc9LFT1x8",
+   "titulo": "Amigos de verdad: un día su amigo no vino al banco… y fue a buscarlo | Historia cristiana",
+   "fecha": "2026-12-01",
+   "corto": true,
+   "enlace": "https://www.youtube.com/shorts/gAYc9LFT1x8"
+  },
+  {
+   "id": "Hvf8S1o61f4",
+   "titulo": "Cristo viene: 1 Hora de Piano para Orar y Descansar en su Paz esta Navidad | Sin Anuncios",
+   "fecha": "2026-12-01",
+   "corto": false,
+   "enlace": "https://www.youtube.com/watch?v=Hvf8S1o61f4"
+  },
+  {
    "id": "-OezTw0l8JE",
    "titulo": "Tartamudez: debía leer ante todo el colegio… y nadie lo olvidó | Historia cristiana",
    "fecha": "2026-12-01",
@@ -28,20 +42,6 @@
    "fecha": "2026-11-29",
    "corto": false,
    "enlace": "https://www.youtube.com/watch?v=6_rDK_o4Dt8"
-  },
-  {
-   "id": "32HAIyk_jd8",
-   "titulo": "Película cristiana: «El trato» que Jonás no quiso aceptar | La Profecía, cap. 3",
-   "fecha": "2026-11-29",
-   "corto": true,
-   "enlace": "https://www.youtube.com/shorts/32HAIyk_jd8"
-  },
-  {
-   "id": "6BiBbScvjss",
-   "titulo": "La Profecía | Tráiler oficial | Novela cristiana juvenil distópica (Sin Código, libro 1)",
-   "fecha": "2026-11-29",
-   "corto": false,
-   "enlace": "https://www.youtube.com/watch?v=6BiBbScvjss"
   }
  ]
 }
