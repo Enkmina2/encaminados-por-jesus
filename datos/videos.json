@@ -2,6 +2,27 @@
  "canal": "UCba5HqD3ftT7QIRCyMqfXyA",
  "videos": [
   {
+   "id": "O--C4QI2fDc",
+   "titulo": "Inmigrante: se reía del acento del chico nuevo… hasta oír a su abuelo | Historia cristiana",
+   "fecha": "2026-12-03",
+   "corto": true,
+   "enlace": "https://www.youtube.com/shorts/O--C4QI2fDc"
+  },
+  {
+   "id": "GAtR2ib1JZQ",
+   "titulo": "Navidad en soledad: La historia que cambió todo",
+   "fecha": "2026-12-02",
+   "corto": false,
+   "enlace": "https://www.youtube.com/watch?v=GAtR2ib1JZQ"
+  },
+  {
+   "id": "GXp8Qs1AWI8",
+   "titulo": "Honestidad: encontró una cartera llena de dinero y nadie lo veía | Historia cristiana",
+   "fecha": "2026-12-02",
+   "corto": true,
+   "enlace": "https://www.youtube.com/shorts/GXp8Qs1AWI8"
+  },
+  {
    "id": "y35zzoQ65aU",
    "titulo": "Apariencias engañan: la juzgó por su abrigo… y después supo quién era | Historia cristiana",
    "fecha": "2026-12-02",
@@ -21,27 +42,6 @@
    "fecha": "2026-12-01",
    "corto": false,
    "enlace": "https://www.youtube.com/watch?v=Hvf8S1o61f4"
-  },
-  {
-   "id": "-OezTw0l8JE",
-   "titulo": "Tartamudez: debía leer ante todo el colegio… y nadie lo olvidó | Historia cristiana",
-   "fecha": "2026-12-01",
-   "corto": true,
-   "enlace": "https://www.youtube.com/shorts/-OezTw0l8JE"
-  },
-  {
-   "id": "PxBA0txVH44",
-   "titulo": "No te rindas: iba a abandonar la maratón y un anciano le dijo esto | Historia cristiana",
-   "fecha": "2026-11-30",
-   "corto": true,
-   "enlace": "https://www.youtube.com/shorts/PxBA0txVH44"
-  },
-  {
-   "id": "Xt7H3Ygppto",
-   "titulo": "Ansiedad: escribió todos sus miedos… y al releerlos se quedó helada | Historia cristiana",
-   "fecha": "2026-11-30",
-   "corto": true,
-   "enlace": "https://www.youtube.com/shorts/Xt7H3Ygppto"
   }
  ]
 }
