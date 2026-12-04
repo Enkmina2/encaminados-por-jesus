@@ -2,6 +2,13 @@
  "canal": "UCba5HqD3ftT7QIRCyMqfXyA",
  "videos": [
   {
+   "id": "BBC_Xqn_rZs",
+   "titulo": "Pesebre de cartón: sin regalos esa Navidad, y su padre lloró al verlo | Historia cristiana",
+   "fecha": "2026-12-04",
+   "corto": true,
+   "enlace": "https://www.youtube.com/shorts/BBC_Xqn_rZs"
+  },
+  {
    "id": "PvhOtcCQDlQ",
    "titulo": "Mentir: rompió el jarrón y culpó a su hermano… pero el abuelo lo vio | Historia cristiana",
    "fecha": "2026-12-03",
@@ -35,13 +42,6 @@
    "fecha": "2026-12-02",
    "corto": true,
    "enlace": "https://www.youtube.com/shorts/y35zzoQ65aU"
-  },
-  {
-   "id": "gAYc9LFT1x8",
-   "titulo": "Amigos de verdad: un día su amigo no vino al banco… y fue a buscarlo | Historia cristiana",
-   "fecha": "2026-12-01",
-   "corto": true,
-   "enlace": "https://www.youtube.com/shorts/gAYc9LFT1x8"
   }
  ]
 }
