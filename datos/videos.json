@@ -2,6 +2,20 @@
  "canal": "UCba5HqD3ftT7QIRCyMqfXyA",
  "videos": [
   {
+   "id": "jiqG5qXySeY",
+   "titulo": "Cómo tener tu lugar secreto de oración con Dios en casa | Mateo 6:6 (oración guiada)",
+   "fecha": "2026-12-05",
+   "corto": false,
+   "enlace": "https://www.youtube.com/watch?v=jiqG5qXySeY"
+  },
+  {
+   "id": "gKVxlHaunUE",
+   "titulo": "Alzhéimer: ya no reconocía a su nieta… pero cantó entero su himno | Canción cristiana",
+   "fecha": "2026-12-05",
+   "corto": true,
+   "enlace": "https://www.youtube.com/shorts/gKVxlHaunUE"
+  },
+  {
    "id": "UDODtUmoIMo",
    "titulo": "Duelo: cada noche oía el último audio de su marido… y nunca el final | Historia cristiana",
    "fecha": "2026-12-04",
@@ -28,20 +42,6 @@
    "fecha": "2026-12-03",
    "corto": true,
    "enlace": "https://www.youtube.com/shorts/O--C4QI2fDc"
-  },
-  {
-   "id": "GAtR2ib1JZQ",
-   "titulo": "Navidad en soledad: La historia que cambió todo",
-   "fecha": "2026-12-02",
-   "corto": false,
-   "enlace": "https://www.youtube.com/watch?v=GAtR2ib1JZQ"
-  },
-  {
-   "id": "GXp8Qs1AWI8",
-   "titulo": "Honestidad: encontró una cartera llena de dinero y nadie lo veía | Historia cristiana",
-   "fecha": "2026-12-02",
-   "corto": true,
-   "enlace": "https://www.youtube.com/shorts/GXp8Qs1AWI8"
   }
  ]
 }
