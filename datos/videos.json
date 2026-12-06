@@ -2,6 +2,13 @@
  "canal": "UCba5HqD3ftT7QIRCyMqfXyA",
  "videos": [
   {
+   "id": "xmNBrsF7Zvw",
+   "titulo": "Lotería: le tocó el Gordo… y en un año perdió lo que más quería | Historia cristiana",
+   "fecha": "2026-12-05",
+   "corto": true,
+   "enlace": "https://www.youtube.com/shorts/xmNBrsF7Zvw"
+  },
+  {
    "id": "jiqG5qXySeY",
    "titulo": "Cómo tener tu lugar secreto de oración con Dios en casa | Mateo 6:6 (oración guiada)",
    "fecha": "2026-12-05",
@@ -35,13 +42,6 @@
    "fecha": "2026-12-03",
    "corto": true,
    "enlace": "https://www.youtube.com/shorts/PvhOtcCQDlQ"
-  },
-  {
-   "id": "O--C4QI2fDc",
-   "titulo": "Inmigrante: se reía del acento del chico nuevo… hasta oír a su abuelo | Historia cristiana",
-   "fecha": "2026-12-03",
-   "corto": true,
-   "enlace": "https://www.youtube.com/shorts/O--C4QI2fDc"
   }
  ]
 }
