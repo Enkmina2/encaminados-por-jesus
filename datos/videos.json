@@ -2,6 +2,13 @@
  "canal": "UCba5HqD3ftT7QIRCyMqfXyA",
  "videos": [
   {
+   "id": "YX8qBiMyyE8",
+   "titulo": "Robar: robó en la tienda del barrio con 12 años… y volvió con un sobre | Historia cristiana",
+   "fecha": "2026-12-06",
+   "corto": true,
+   "enlace": "https://www.youtube.com/shorts/YX8qBiMyyE8"
+  },
+  {
    "id": "xmNBrsF7Zvw",
    "titulo": "Lotería: le tocó el Gordo… y en un año perdió lo que más quería | Historia cristiana",
    "fecha": "2026-12-05",
@@ -35,13 +42,6 @@
    "fecha": "2026-12-04",
    "corto": true,
    "enlace": "https://www.youtube.com/shorts/BBC_Xqn_rZs"
-  },
-  {
-   "id": "PvhOtcCQDlQ",
-   "titulo": "Mentir: rompió el jarrón y culpó a su hermano… pero el abuelo lo vio | Historia cristiana",
-   "fecha": "2026-12-03",
-   "corto": true,
-   "enlace": "https://www.youtube.com/shorts/PvhOtcCQDlQ"
   }
  ]
 }
