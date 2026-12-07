@@ -2,6 +2,13 @@
  "canal": "UCba5HqD3ftT7QIRCyMqfXyA",
  "videos": [
   {
+   "id": "eFgK6AZN0Cc",
+   "titulo": "Grano de mostaza: su iglesia de 5 iba a cerrar y una niña pidió esto | Historia cristiana",
+   "fecha": "2026-12-06",
+   "corto": true,
+   "enlace": "https://www.youtube.com/shorts/eFgK6AZN0Cc"
+  },
+  {
    "id": "YX8qBiMyyE8",
    "titulo": "Robar: robó en la tienda del barrio con 12 años… y volvió con un sobre | Historia cristiana",
    "fecha": "2026-12-06",
@@ -35,13 +42,6 @@
    "fecha": "2026-12-04",
    "corto": true,
    "enlace": "https://www.youtube.com/shorts/UDODtUmoIMo"
-  },
-  {
-   "id": "BBC_Xqn_rZs",
-   "titulo": "Pesebre de cartón: sin regalos esa Navidad, y su padre lloró al verlo | Historia cristiana",
-   "fecha": "2026-12-04",
-   "corto": true,
-   "enlace": "https://www.youtube.com/shorts/BBC_Xqn_rZs"
   }
  ]
 }
