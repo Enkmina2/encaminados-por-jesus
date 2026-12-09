@@ -2,6 +2,20 @@
  "canal": "UCba5HqD3ftT7QIRCyMqfXyA",
  "videos": [
   {
+   "id": "3urV1Gf3A2g",
+   "titulo": "Herencia: 20 años sin hablarse por una casa… y sonó el teléfono | Canción cristiana",
+   "fecha": "2026-12-09",
+   "corto": true,
+   "enlace": "https://www.youtube.com/shorts/3urV1Gf3A2g"
+  },
+  {
+   "id": "Gk4aYgj_1_Q",
+   "titulo": "Soledad: tenía un millón de seguidores y nadie la llamó… excepto una | Historia cristiana",
+   "fecha": "2026-12-09",
+   "corto": true,
+   "enlace": "https://www.youtube.com/shorts/Gk4aYgj_1_Q"
+  },
+  {
    "id": "dQfvPRcjj7c",
    "titulo": "Acoso escolar: le quitaban el bocadillo cada día… y un día llevó dos | Canción cristiana",
    "fecha": "2026-12-08",
@@ -28,20 +42,6 @@
    "fecha": "2026-12-08",
    "corto": true,
    "enlace": "https://www.youtube.com/shorts/3fSQcZyGv3s"
-  },
-  {
-   "id": "Q8tliX_8qQw",
-   "titulo": "Adicción al móvil: su hijo le pidió jugar 100 veces… y dejó de pedirlo | Historia cristiana",
-   "fecha": "2026-12-07",
-   "corto": true,
-   "enlace": "https://www.youtube.com/shorts/Q8tliX_8qQw"
-  },
-  {
-   "id": "ge0BBoG8EXo",
-   "titulo": "Pedir ayuda: nunca la aceptaba… hasta que se derrumbó en la escalera | Historia cristiana",
-   "fecha": "2026-12-07",
-   "corto": true,
-   "enlace": "https://www.youtube.com/shorts/ge0BBoG8EXo"
   }
  ]
 }
