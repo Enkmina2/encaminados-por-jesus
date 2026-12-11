@@ -2,6 +2,20 @@
  "canal": "UCba5HqD3ftT7QIRCyMqfXyA",
  "videos": [
   {
+   "id": "HgnUFByYIas",
+   "titulo": "Jubilado: se sentía inútil… hasta que el niño del 3.º llamó a su puerta | Canción cristiana",
+   "fecha": "2026-12-10",
+   "corto": true,
+   "enlace": "https://www.youtube.com/shorts/HgnUFByYIas"
+  },
+  {
+   "id": "kejIOKUBSfU",
+   "titulo": "Residencia: dejó su casa de 50 años… y en la maleta solo metió una cosa | Canción cristiana",
+   "fecha": "2026-12-10",
+   "corto": true,
+   "enlace": "https://www.youtube.com/shorts/kejIOKUBSfU"
+  },
+  {
    "id": "3urV1Gf3A2g",
    "titulo": "Herencia: 20 años sin hablarse por una casa… y sonó el teléfono | Canción cristiana",
    "fecha": "2026-12-09",
@@ -28,20 +42,6 @@
    "fecha": "2026-12-08",
    "corto": true,
    "enlace": "https://www.youtube.com/shorts/DNFfdMdrC4s"
-  },
-  {
-   "id": "IAWU1TnXg7A",
-   "titulo": "Oración para dormir cuando ya no tienes fuerzas 🌙 Duerme esta noche en la paz de Dios",
-   "fecha": "2026-12-08",
-   "corto": false,
-   "enlace": "https://www.youtube.com/watch?v=IAWU1TnXg7A"
-  },
-  {
-   "id": "3fSQcZyGv3s",
-   "titulo": "Generosidad: la abuela dio sus últimos 2 euros… y el pastor la detuvo | Historia cristiana",
-   "fecha": "2026-12-08",
-   "corto": true,
-   "enlace": "https://www.youtube.com/shorts/3fSQcZyGv3s"
   }
  ]
 }
