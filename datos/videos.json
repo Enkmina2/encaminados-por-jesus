@@ -2,6 +2,13 @@
  "canal": "UCba5HqD3ftT7QIRCyMqfXyA",
  "videos": [
   {
+   "id": "Qd2pHxAMsMM",
+   "titulo": "Desconocido: le dio de comer un mes sin saber quién era… | Historia cristiana",
+   "fecha": "2026-12-19",
+   "corto": true,
+   "enlace": "https://www.youtube.com/shorts/Qd2pHxAMsMM"
+  },
+  {
    "id": "2nCrT4UWkAs",
    "titulo": "Muerte: su nieto le preguntó si le daba miedo morir… y ella sonrió | Historia cristiana",
    "fecha": "2026-12-19",
@@ -35,13 +42,6 @@
    "fecha": "2026-12-17",
    "corto": true,
    "enlace": "https://www.youtube.com/shorts/SCYjhV4xx6c"
-  },
-  {
-   "id": "4SM71BMqO38",
-   "titulo": "Remesa de Navidad: les dijo que estaba bien… pero afuera nevaba | Historia cristiana",
-   "fecha": "2026-12-16",
-   "corto": true,
-   "enlace": "https://www.youtube.com/shorts/4SM71BMqO38"
   }
  ]
 }
