@@ -2,6 +2,13 @@
  "canal": "UCba5HqD3ftT7QIRCyMqfXyA",
  "videos": [
   {
+   "id": "Zc_0MbpwT8k",
+   "titulo": "Graduación: no quería que su papá albañil fuera… y entonces habló | Historia cristiana",
+   "fecha": "2026-12-21",
+   "corto": true,
+   "enlace": "https://www.youtube.com/shorts/Zc_0MbpwT8k"
+  },
+  {
    "id": "pVmRswqAxeY",
    "titulo": "Atrapados: un joven sin fe y un anciano, encerrados en el ascensor | Historia cristiana",
    "fecha": "2026-12-21",
@@ -35,13 +42,6 @@
    "fecha": "2026-12-19",
    "corto": true,
    "enlace": "https://www.youtube.com/shorts/2nCrT4UWkAs"
-  },
-  {
-   "id": "8TSPiG9o3jE",
-   "titulo": "Despido: fingía ir a trabajar cada día… hasta que su hija escribió esto | Historia cristiana",
-   "fecha": "2026-12-18",
-   "corto": true,
-   "enlace": "https://www.youtube.com/shorts/8TSPiG9o3jE"
   }
  ]
 }
