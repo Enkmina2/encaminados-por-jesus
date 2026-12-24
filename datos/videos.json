@@ -2,6 +2,13 @@
  "canal": "UCba5HqD3ftT7QIRCyMqfXyA",
  "videos": [
   {
+   "id": "mVmjYMUJkCM",
+   "titulo": "Soledad: subía al colectivo sin ir a ningún lado… y el chofer lo supo | Historia cristiana",
+   "fecha": "2026-12-23",
+   "corto": true,
+   "enlace": "https://www.youtube.com/shorts/mVmjYMUJkCM"
+  },
+  {
    "id": "5k1jz3ReEAk",
    "titulo": "Deuda: le debía dinero a su hermano y llevaba 10 años sin verlo | Historia cristiana",
    "fecha": "2026-12-23",
@@ -35,13 +42,6 @@
    "fecha": "2026-12-21",
    "corto": true,
    "enlace": "https://www.youtube.com/shorts/pVmRswqAxeY"
-  },
-  {
-   "id": "Prq4vOt0jgU",
-   "titulo": "Apagón: 10 años sin hablarle a su vecino… y esa noche tocó su puerta | Historia cristiana",
-   "fecha": "2026-12-20",
-   "corto": true,
-   "enlace": "https://www.youtube.com/shorts/Prq4vOt0jgU"
   }
  ]
 }
