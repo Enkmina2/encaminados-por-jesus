@@ -2,6 +2,13 @@
  "canal": "UCba5HqD3ftT7QIRCyMqfXyA",
  "videos": [
   {
+   "id": "wB4ilzxdsog",
+   "titulo": "Nochebuena: iba a cenar sola por primera vez… y llamaron a la puerta | Canción cristiana",
+   "fecha": "2026-12-24",
+   "corto": true,
+   "enlace": "https://www.youtube.com/shorts/wB4ilzxdsog"
+  },
+  {
    "id": "mVmjYMUJkCM",
    "titulo": "Soledad: subía al colectivo sin ir a ningún lado… y el chofer lo supo | Historia cristiana",
    "fecha": "2026-12-23",
@@ -35,13 +42,6 @@
    "fecha": "2026-12-21",
    "corto": true,
    "enlace": "https://www.youtube.com/shorts/Zc_0MbpwT8k"
-  },
-  {
-   "id": "pVmRswqAxeY",
-   "titulo": "Atrapados: un joven sin fe y un anciano, encerrados en el ascensor | Historia cristiana",
-   "fecha": "2026-12-21",
-   "corto": true,
-   "enlace": "https://www.youtube.com/shorts/pVmRswqAxeY"
   }
  ]
 }
