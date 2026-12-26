@@ -46,5 +46,5 @@ Para revisar una tarea: claude.ai → tareas programadas → comprobar que tiene
 ## Texto RVR1960 del Nuevo Testamento
 
 - `datos/rvr1960-nt.json`: un versículo por entrada, con clave «Libro cap:ver». Lo usa `scripts/generar_mes.py` para el versículo de cada día.
-- Por ahora solo contiene Mateo 1, copiado de un repositorio público (josevladimir/bible-json). Esa licencia MIT cubre su código, no el texto de la RVR1960, que tiene copyright de las Sociedades Bíblicas Unidas. Por eso solo se publica una cita corta por día y, al aprobar, conviene contrastar cada versículo con BibleGateway.
+- Por ahora contiene Mateo 1 a 3, copiado de un repositorio público (josevladimir/bible-json). Esa licencia MIT cubre su código, no el texto de la RVR1960, que tiene copyright de las Sociedades Bíblicas Unidas. Por eso solo se publica una cita corta por día y, al aprobar, conviene contrastar cada versículo con BibleGateway.
 - Para seguir con otros libros hay que añadir sus versículos con el mismo criterio.

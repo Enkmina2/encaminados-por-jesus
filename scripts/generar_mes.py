@@ -81,6 +81,19 @@ def avanzar(lectura, textos):
         raise SystemExit(f"No hay texto para seguir después de {libro} {cap}:{ver}. Añádelo a {RUTA_TEXTOS}.")
 
 
+def colocar(lectura, textos):
+    """Si la lectura apunta a un versículo que no existe (fin de capítulo o de libro), pasa al siguiente que haya."""
+    libro, cap = lectura["libro"], lectura["capitulo"]
+    if siguiente_versiculo(lectura, textos):
+        return
+    libros = list(CODIGO_NT)
+    candidatos = [(libro, cap + 1)] + [(x, 1) for x in libros[libros.index(libro) + 1:][:1]]
+    for otro, c in candidatos:
+        if f"{otro} {c}:1" in textos:
+            lectura.update(libro=otro, capitulo=c, versiculo=1)
+            return
+
+
 def llamar_modelo(prompt):
     cuerpo = json.dumps({
         "model": MODELO, "max_tokens": 16000,
@@ -118,6 +131,7 @@ def main():
     textos = cargar(RUTA_TEXTOS, {})
     paralelos = cargar(RUTA_PARALELOS, {})
     lectura = cargar(RUTA_LECTURA, {"libro": "Mateo", "capitulo": 1, "versiculo": 1})
+    colocar(lectura, textos)
 
     # Un versículo por día pendiente, en orden de lectura
     refs = []
