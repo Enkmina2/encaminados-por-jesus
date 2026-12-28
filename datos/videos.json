@@ -2,6 +2,20 @@
  "canal": "UCba5HqD3ftT7QIRCyMqfXyA",
  "videos": [
   {
+   "id": "5YMPHc9L1dw",
+   "titulo": "Le dije «ahorita voy» a mi papá toda la vida… hasta que mi hijo me lo dijo a mí",
+   "fecha": "2026-12-28",
+   "corto": true,
+   "enlace": "https://www.youtube.com/shorts/5YMPHc9L1dw"
+  },
+  {
+   "id": "kCl629CTyAY",
+   "titulo": "Robo: encontró su bicicleta robada con otro niño… y su papá lo frenó | Historia cristiana",
+   "fecha": "2026-12-28",
+   "corto": true,
+   "enlace": "https://www.youtube.com/shorts/kCl629CTyAY"
+  },
+  {
    "id": "CIlt-QoPeMw",
    "titulo": "Avería en la nieve: el mecánico no les quiso cobrar… y les dijo por qué | Historia cristiana",
    "fecha": "2026-12-27",
@@ -28,20 +42,6 @@
    "fecha": "2026-12-26",
    "corto": true,
    "enlace": "https://www.youtube.com/shorts/XlOtEZAXgFA"
-  },
-  {
-   "id": "MWjkyVucTN4",
-   "titulo": "Oración Poderosa de 1 Hora para Confiar en Dios 🙏 Señor, tú lo harás: familia, salud y paz",
-   "fecha": "2026-12-26",
-   "corto": false,
-   "enlace": "https://www.youtube.com/watch?v=MWjkyVucTN4"
-  },
-  {
-   "id": "sK59and-ywA",
-   "titulo": "Terremoto: perdieron la casa en 40 segundos… pero no lo importante | Historia cristiana",
-   "fecha": "2026-12-26",
-   "corto": true,
-   "enlace": "https://www.youtube.com/shorts/sK59and-ywA"
   }
  ]
 }
