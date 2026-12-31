@@ -2,6 +2,27 @@
  "canal": "UCba5HqD3ftT7QIRCyMqfXyA",
  "videos": [
   {
+   "id": "K1-lijVZ9vI",
+   "titulo": "Mi hija me tradujo al doctor… y me mintió | Historia cristiana",
+   "fecha": "2026-12-31",
+   "corto": true,
+   "enlace": "https://www.youtube.com/shorts/K1-lijVZ9vI"
+  },
+  {
+   "id": "2GjqbswWKmY",
+   "titulo": "Año nuevo con Dios: mi madre puso un plato de más en Nochevieja | Historia cristiana",
+   "fecha": "2026-12-31",
+   "corto": true,
+   "enlace": "https://www.youtube.com/shorts/2GjqbswWKmY"
+  },
+  {
+   "id": "9703SwFvPuc",
+   "titulo": "Adiós 2026, bienvenido 2027: el huésped que se marcha esta noche | Reflexión de fin de año",
+   "fecha": "2026-12-31",
+   "corto": false,
+   "enlace": "https://www.youtube.com/watch?v=9703SwFvPuc"
+  },
+  {
    "id": "NIUkJTbr-0I",
    "titulo": "Carta de Reyes: no pidió juguetes… pidió que papá dejara de gritar | Historia cristiana",
    "fecha": "2026-12-30",
@@ -21,27 +42,6 @@
    "fecha": "2026-12-29",
    "corto": true,
    "enlace": "https://www.youtube.com/shorts/eEeXQT6If6g"
-  },
-  {
-   "id": "MPp9grbY5J8",
-   "titulo": "Trampa: le pasaron las respuestas del examen final… y ella dijo que no | Historia cristiana",
-   "fecha": "2026-12-29",
-   "corto": true,
-   "enlace": "https://www.youtube.com/shorts/MPp9grbY5J8"
-  },
-  {
-   "id": "XMtT7ErKs7U",
-   "titulo": "Panadera: cada madrugada dejaba pan en la puerta… y un día lo vio | Canción cristiana",
-   "fecha": "2026-12-28",
-   "corto": true,
-   "enlace": "https://www.youtube.com/shorts/XMtT7ErKs7U"
-  },
-  {
-   "id": "5YMPHc9L1dw",
-   "titulo": "Le dije «ahorita voy» a mi papá toda la vida… hasta que mi hijo me lo dijo a mí",
-   "fecha": "2026-12-28",
-   "corto": true,
-   "enlace": "https://www.youtube.com/shorts/5YMPHc9L1dw"
   }
  ]
 }
