@@ -2,6 +2,27 @@
  "canal": "UCba5HqD3ftT7QIRCyMqfXyA",
  "videos": [
   {
+   "id": "0prW60UV-rs",
+   "titulo": "Feliz Año Nuevo 2027 en 24 idiomas 🎆 Salmo 65:11",
+   "fecha": "2026-12-31",
+   "corto": true,
+   "enlace": "https://www.youtube.com/shorts/0prW60UV-rs"
+  },
+  {
+   "id": "qzYp01P_0cU",
+   "titulo": "Si te dejaron sola, escucha esto antes de dormir 🙏 Salmo 27:10",
+   "fecha": "2026-12-31",
+   "corto": true,
+   "enlace": "https://www.youtube.com/shorts/qzYp01P_0cU"
+  },
+  {
+   "id": "s3TMPTbwwl8",
+   "titulo": "Nochevieja: ella escondió un cuaderno todo el año… y él lo leyó llorando | Año Nuevo 2027",
+   "fecha": "2026-12-31",
+   "corto": false,
+   "enlace": "https://www.youtube.com/watch?v=s3TMPTbwwl8"
+  },
+  {
    "id": "K1-lijVZ9vI",
    "titulo": "Mi hija me tradujo al doctor… y me mintió | Historia cristiana",
    "fecha": "2026-12-31",
@@ -21,27 +42,6 @@
    "fecha": "2026-12-31",
    "corto": false,
    "enlace": "https://www.youtube.com/watch?v=9703SwFvPuc"
-  },
-  {
-   "id": "NIUkJTbr-0I",
-   "titulo": "Carta de Reyes: no pidió juguetes… pidió que papá dejara de gritar | Historia cristiana",
-   "fecha": "2026-12-30",
-   "corto": true,
-   "enlace": "https://www.youtube.com/shorts/NIUkJTbr-0I"
-  },
-  {
-   "id": "1Wvwo8zGW-E",
-   "titulo": "Remesa: su hijo en Estados Unidos dejó de mandar dinero… y de llamar | Historia cristiana",
-   "fecha": "2026-12-30",
-   "corto": true,
-   "enlace": "https://www.youtube.com/shorts/1Wvwo8zGW-E"
-  },
-  {
-   "id": "eEeXQT6If6g",
-   "titulo": "Año nuevo: 15 eneros sin cumplir un solo propósito… hasta este | Historia cristiana",
-   "fecha": "2026-12-29",
-   "corto": true,
-   "enlace": "https://www.youtube.com/shorts/eEeXQT6If6g"
   }
  ]
 }
