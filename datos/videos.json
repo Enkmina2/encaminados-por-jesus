@@ -2,6 +2,13 @@
  "canal": "UCba5HqD3ftT7QIRCyMqfXyA",
  "videos": [
   {
+   "id": "Tp5ppm_xYrQ",
+   "titulo": "Atropellé a su perro, huí… y la niña tocó a mi puerta | Historia cristiana",
+   "fecha": "2027-01-02",
+   "corto": true,
+   "enlace": "https://www.youtube.com/shorts/Tp5ppm_xYrQ"
+  },
+  {
    "id": "xZ6GeFaUrAU",
    "titulo": "Si no puedes dormir, escucha esto antes de cerrar los ojos 🙏 Salmo 4:8",
    "fecha": "2027-01-01",
@@ -35,13 +42,6 @@
    "fecha": "2026-12-31",
    "corto": false,
    "enlace": "https://www.youtube.com/watch?v=s3TMPTbwwl8"
-  },
-  {
-   "id": "K1-lijVZ9vI",
-   "titulo": "Mi hija me tradujo al doctor… y me mintió | Historia cristiana",
-   "fecha": "2026-12-31",
-   "corto": true,
-   "enlace": "https://www.youtube.com/shorts/K1-lijVZ9vI"
   }
  ]
 }
